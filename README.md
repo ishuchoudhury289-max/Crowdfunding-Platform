@@ -18,3 +18,4 @@ To empower creators and innovators worldwide by providing a decentralized platfo
 - Integrate with frontend DApp using React and Web3.js.
 - Deploy on Layer 2 solutions like Polygon for lower gas fees.
 - Enable multiple currencies and DAO-based project verification.
+<img width="1790" height="729" alt="image" src="https://github.com/user-attachments/assets/c18dda47-e254-4043-9a56-7f0f172f0c4a" />
